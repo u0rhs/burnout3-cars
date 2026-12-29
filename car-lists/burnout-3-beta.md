@@ -1,0 +1,60 @@
+# Burnout 3 Beta: 52 cars
+
+All cars by oob (Fresh_Burnout3). Each one drives with the handling of its donor, the game's car it was made to replace, and races against rivals of its donor's class. Generated from the cars' `car.ini` files by `tools/make_car_lists.py`.
+
+By class: Muscle 10, Super 9, Compact 8, Coupe 8, Sports 8, Heavyweight 7, Special 2.
+
+| # | Name | Class | Donor | Own engine sound | Different from the finished car | Folder |
+|---|---|---|---|---|---|---|
+| 1 | COMPACT TYPE 1 (BETA) | Compact | COMP/CAR1 |  | other stickers, other paints | `5001-btcomp1j8` |
+| 2 | COMPACT TYPE 2 (BETA) | Compact | COMP/CAR2 |  | other body details, other livery | `5002-btcomp2` |
+| 3 | COMPACT TYPE 3 (BETA) | Compact | COMP/CAR3 |  | other stickers, other paints | `5003-btcomp3j8` |
+| 4 | TUNED COMPACT (BETA) | Compact | COMP/CAR4 |  | other livery (black, checks) | `5004-btcomp4` |
+| 5 | CUSTOM COMPACT (BETA) | Compact | COMP/CAR6 |  | other livery | `5005-btcomp6` |
+| 6 | ASSASSIN COMPACT (BETA) | Compact | COMP/CAR7 |  | its own stickers, other paints | `5006-btcomp7` |
+| 7 | COMPACT PROTOTYPE (BETA) | Compact | COMP/CAR8 |  | other paints | `5007-btcomp8` |
+| 8 | COMPACT DX (BETA) | Compact | COMP/CAR9 |  | other livery (white roof) | `5008-btcomp9` |
+| 9 | MUSCLE TYPE 1 (BETA) | Muscle | MSCL/CAR1 |  | other paints (white with blue stripes, light blue) | `5009-btmscl1j8` |
+| 10 | MUSCLE TYPE 2 (BETA) | Muscle | MSCL/CAR2 |  | Mourtinelli livery, other lights | `5010-btmscl2` |
+| 11 | MUSCLE TYPE 3 (BETA) | Muscle | MSCL/CAR3 |  | other paints | `5011-btmscl3` |
+| 12 | TUNED MUSCLE (BETA) | Muscle | MSCL/CAR4 |  | other paints | `5012-btmscl4` |
+| 13 | MODIFIED MUSCLE (BETA) | Muscle | MSCL/CAR5 |  | other front, other livery | `5013-btmscl5` |
+| 14 | MODIFIED MUSCLE (JUN 8) | Muscle | MSCL/CAR5 |  | other stickers, other paints | `5014-btmscl5j8` |
+| 15 | CUSTOM MUSCLE (BETA) | Muscle | MSCL/CAR6 |  | other paints | `5015-btmscl6` |
+| 16 | ASSASSIN MUSCLE (BETA) | Muscle | MSCL/CAR7 |  | other front and lights, other livery | `5016-btmscl7` |
+| 17 | MUSCLE PROTOTYPE (BETA) | Muscle | MSCL/CAR8 |  | other paints | `5017-btmscl8j8` |
+| 18 | MUSCLE DX (BETA) | Muscle | MSCL/CAR9 |  | other livery | `5018-btmscl9` |
+| 19 | COUPE TYPE 1 (BETA) | Coupe | CUPE/CAR1 |  | other paints | `5019-btcupe1` |
+| 20 | COUPE TYPE 2 (BETA) | Coupe | CUPE/CAR2 |  | other body details, other livery | `5020-btcupe2` |
+| 21 | COUPE TYPE 3 (BETA) | Coupe | CUPE/CAR3 |  | other paints | `5021-btcupe3j8` |
+| 22 | TUNED COUPE (BETA) | Coupe | CUPE/CAR4 |  | other paints | `5022-btcupe4` |
+| 23 | MODIFIED COUPE (BETA) | Coupe | CUPE/CAR5 |  | other paints | `5023-btcupe5` |
+| 24 | CUSTOM COUPE (BETA) | Coupe | CUPE/CAR6 |  | other livery (white stripe) | `5024-btcupe6` |
+| 25 | ASSASSIN COUPE (BETA) | Coupe | CUPE/CAR7 |  | checked stripe, dark bonnet | `5025-btcupe7` |
+| 26 | COUPE DX (BETA) | Coupe | CUPE/CAR9 |  | other livery | `5026-btcupe9j8` |
+| 27 | SPORTS TYPE 1 (BETA) | Sports | SPRT/CAR1 |  | other body details, other paints (one magenta: a beta placeholder) | `5027-btsprt1` |
+| 28 | SPORTS TYPE 2 (BETA) | Sports | SPRT/CAR2 |  | other paints | `5028-btsprt2` |
+| 29 | SPORTS TYPE 3 (BETA) | Sports | SPRT/CAR3 |  | other wheels, other paints | `5029-btsprt3` |
+| 30 | TUNED SPORTS (BETA) | Sports | SPRT/CAR4 |  | other paints | `5030-btsprt4` |
+| 31 | MODIFIED SPORTS (BETA) | Sports | SPRT/CAR5 |  | other livery | `5031-btsprt5j8` |
+| 32 | CUSTOM SPORTS (BETA) | Sports | SPRT/CAR6 |  | other livery | `5032-btsprt6` |
+| 33 | ASSASSIN SPORTS (BETA) | Sports | SPRT/CAR7 |  | other livery | `5033-btsprt7` |
+| 34 | SPORTS DX (BETA) | Sports | SPRT/CAR9 |  | other livery | `5034-btsprt9` |
+| 35 | SUPER TYPE 1 (BETA) | Super | SUPR/CAR1 |  | other paints | `5035-btsupr1` |
+| 36 | SUPER TYPE 2 (BETA) | Super | SUPR/CAR2 |  | other livery | `5036-btsupr2` |
+| 37 | SUPER TYPE 3 (BETA) | Super | SUPR/CAR3 |  | other paints | `5037-btsupr3` |
+| 38 | MODIFIED SUPER (BETA) | Super | SUPR/CAR5 |  | other body details, other paints | `5038-btsupr5j8` |
+| 39 | CUSTOM SUPER (BETA) | Super | SUPR/CAR6 |  | other livery (no blue stripe) | `5039-btsupr6` |
+| 40 | CUSTOM SUPER (JUN 8) | Super | SUPR/CAR6 |  | other paints | `5040-btsupr6j8` |
+| 41 | ASSASSIN SUPER (BETA) | Super | SUPR/CAR7 |  | other paints | `5041-btsupr7j8` |
+| 42 | SUPER PROTOTYPE (BETA) | Super | SUPR/CAR8 |  | other paints | `5042-btsupr8` |
+| 43 | SUPER DX (BETA) | Super | SUPR/CAR9 |  | other livery, small shape changes | `5043-btsupr9` |
+| 44 | EURO-CIRCUIT RACER (BETA) | Special | HSPC/CAR22 |  | other stickers, other paints | `5044-bthspc22` |
+| 45 | US CIRCUIT RACER (BETA) | Special | HSPC/CAR24 |  | other livery (white) | `5045-bthspc24j8` |
+| 46 | HEAVY PICKUP (BETA) | Heavyweight | HEVY/CAR1 |  | other paints | `5046-bthevy1j8` |
+| 47 | 4WD HEAVY DUTY (BETA) | Heavyweight | HEVY/CAR4 |  | other body details, other paints | `5047-bthevy4j8` |
+| 48 | B-TEAM VAN (BETA) | Heavyweight | HEVY/CAR5 |  | other body, other paint | `5048-bthevy5` |
+| 49 | DELIVERY TRUCK (BETA) | Heavyweight | HEVY/CAR6 |  | other paint | `5049-bthevy6` |
+| 50 | TRACTOR CAB (BETA) | Heavyweight | HEVY/CAR7 |  | other paint (white) | `5050-bthevy7` |
+| 51 | LONGNOSE CAB (BETA) | Heavyweight | HEVY/CAR8 |  | other paint (white) | `5051-bthevy8` |
+| 52 | CITY BUS (BETA) | Heavyweight | HEVY/CAR9 |  | other livery | `5052-bthevy9` |

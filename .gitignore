@@ -1,0 +1,11 @@
+# No car files in this repository's history: they go only into the releases' zips
+*.bgv
+*.BGV
+*.hwd
+*.HWD
+*.lwd
+*.LWD
+*.zip
+*.b3mod
+*.png
+textures/
