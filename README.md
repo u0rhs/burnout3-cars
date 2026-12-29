@@ -16,7 +16,8 @@ claimed for them. Questions, or a car of yours in here that shouldn't be? Open a
 ## Installing a pack
 
 1. **Unzip the pack.**
-2. In the launcher: **Game Data > Custom cars > Import from folder...**, and pick the unzipped folder.
+2. In the launcher: **Game Data > Custom cars > Import from folder...** (Game Data has two of those buttons: **the one
+   under Custom cars**), and pick the unzipped folder.
    (**Not Import car pack...**: it leaves some of these cars out.)
 3. In the game: SINGLE EVENT, **SELECT CAR > CUSTOM**.
 
@@ -97,7 +98,8 @@ By Braia, also on the releases page. They're mods for the launcher's **Mods** pa
 - **Factory car fixes and colours** ([b3-factory-car-fixes.b3mod](https://github.com/u0rhs/burnout3-cars/releases/latest/download/b3-factory-car-fixes.b3mod)):
   fixes for two of the game's own cars (the Custom Compact's misplaced light, the Modified Sports' crash deformation)
   and new colours: three for the Custom Coupe Ultimate, one for the Classic Hotrod, and the Blacklist livery as the
-  Assassin Coupe's colour 4. Change colours with Square on SELECT CAR. It needs the North American disc (SLUS-21050).
+  Assassin Coupe's colour 4. Change colours on SELECT CAR with
+  Square (PlayStation pad), X (Xbox pad) or V (keyboard). It needs the North American disc (SLUS-21050).
 
 ## What you need
 
@@ -122,8 +124,8 @@ donor's class), **RIVALS USE CUSTOM CARS** and **CUSTOM CARS IN THEIR SERIES**. 
 
 - **Blurry or plain paint:** turn on the pack's texture mod (above) on the **Mods** page.
 - **A car isn't on SELECT CAR:** imported with Import car pack...? Import the unzipped folder again with **Import from
-  folder...**: it brings in the cars the other one left out. Game Data > Custom cars lists every car it left out, with
-  the reason. Check that CUSTOM CARS is on, and start the game again after importing.
+  folder...** under Custom cars: it brings in the cars the other one left out. Game Data > Custom cars lists every car
+  it left out, with the reason. Check that CUSTOM CARS is on, and start the game again after importing.
 - **Not in World Tour:** turn on EXTRA CARS IN WORLD TOUR. Cars with a Heavyweight donor are never offered there (the
   World Tour events have no heavyweights), and a class shows about 20 extra cars at most.
 - **The wrong engine sound:** most cars use their donor's sound; that's expected.

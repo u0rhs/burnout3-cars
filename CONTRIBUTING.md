@@ -25,7 +25,8 @@ Cars made for Burnout 3 Native are welcome here, from anyone. Three things:
    or HEVY). A car with an engine sound of its own adds `hwd = car.hwd` and `lwd = car.lwd`, with those files beside
    it.
 
-**Try them first:** import the folder in the launcher (Game Data > Custom cars > Import from folder...), drive a race
+**Try them first:** import the folder in the launcher (Game Data > Custom cars > Import from folder..., the one under
+Custom cars), drive a race
 with each car and look at them in the Showroom.
 
 **Then open an [issue](https://github.com/u0rhs/burnout3-cars/issues)** with a link to a zip of your cars (any file host), your name as you want it
