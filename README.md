@@ -26,7 +26,8 @@ in it, up to four folders deep, and says how many it brought in.
 
 **A mod** (below the packs): launcher > **Mods > Add mod...**, pick the `.b3mod` file, and turn it on in the
 list. The **Super Type 1 DX and GT** need theirs for their own handling: add `super-type-1-dxgt.b3mod` the same way,
-turn it on and allow it.
+turn it on and allow it. (From the next version of Burnout 3 Native on, not even that: since pack 1.1 the handling is
+in the cars themselves.)
 
 Importing turns on SETTINGS > EXTRAS > **CUSTOM CARS**; the launcher's **Showroom** shows the cars too. **Coming:**
 in the next version of Burnout 3 Native, the launcher's **Get Mods** page will install these packs and mods with one
@@ -115,7 +116,8 @@ last one by Azzie. Braia's three are on the launcher's **Get Mods** page too (Bu
   a script that gives the Super Type 1 DX and GT handling of their own, and SELECT CAR's bars show it. The launcher
   asks you to allow it when you turn it on (it writes the game's memory to set the numbers). Races with it keep their
   own records; online, everyone in a game needs it too, as with every gameplay mod. Without it the two cars drive like
-  the Super Type 1.
+  the Super Type 1. Needed for Burnout 3 Native 1.6.1 and older only: pack 1.1 has the same numbers in the cars
+  themselves, and the next version reads them from there.
 
 ## What you need
 
@@ -128,7 +130,8 @@ last one by Azzie. Braia's three are on the launcher's **Get Mods** page too (Bu
 Each car keeps its own look but drives with the handling of its **donor**: the game's car it was made to replace. Its
 rivals are cars of the donor's class (Compact, Muscle, Coupe, Sports, Super, Special or Heavyweight), and the car lists
 say which donor each one has, and which cars bring their own engine sound; the others sound like their donor. The
-Super Type 1 DX and GT drive with handling of their own while their mod is on.
+Super Type 1 DX and GT have handling of their own: with their mod on 1.6.1 and older, from the cars themselves in the
+next version.
 
 A race with a custom car counts towards your profile (totals and unlocks), but its records, ghosts and best times are
 kept apart from the game's. Nothing of the car goes into your save.

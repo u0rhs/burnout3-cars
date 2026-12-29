@@ -1,6 +1,6 @@
 # Super Type 1 DX and GT: 2 cars
 
-All cars by Azzie. With the mod Super Type 1 DX and GT: driving (super-type-1-dxgt.b3mod) on, they drive with handling of their own; without it, with the handling of their donor, the game's car they were made to replace. They race against rivals of the donor's class. Generated from the cars' `car.ini` files by `tools/make_car_lists.py`.
+All cars by Azzie. Each one drives with Azzie's own handling numbers (in its `car.ini`: Burnout 3 Native 1.6.2 and newer; on 1.6.1 the mod Super Type 1 DX and GT: driving (super-type-1-dxgt.b3mod) gives them the same), on its donor, the game's car it was made to replace; online every player's copy drives it with the donor's handling. They race against rivals of the donor's class. Generated from the cars' `car.ini` files by `tools/make_car_lists.py`.
 
 By class: Super 2.
 

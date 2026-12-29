@@ -64,8 +64,10 @@ def main(src, dst, diff_csv=None):
             sys.exit(f'unknown pack folder: {pack.name}')
         slug, title, maker = PACKS[key]
         rows = []
+        numbers = 0   # cars with driving numbers of their own (car.ini's [driving]: keys "group|name")
         for car in sorted(c for c in pack.iterdir() if c.is_dir()):
             ini = read_ini(car / 'car.ini')
+            numbers += any('|' in k for k in ini)
             cls, _, num = ini['donor'].partition('/')
             own = 'yes' if 'hwd' in ini and 'lwd' in ini else ''
             extra = f" {diff.get(car.name, '')} |" if slug in DIFF_PACKS else ''
@@ -74,7 +76,11 @@ def main(src, dst, diff_csv=None):
         for r in rows:
             c = r.split(' | ')[2]
             classes[c] = classes.get(c, 0) + 1
-        drive = (f'With the mod {OWN_HANDLING[slug]} on, they drive with handling of their own; without it, with the handling of '
+        drive = (f'Each one drives with {maker}\'s own handling numbers (in its `car.ini`: Burnout 3 Native 1.6.2 and newer; on 1.6.1 '
+                 f'the mod {OWN_HANDLING[slug]} gives them the same), on its donor, the game\'s car it was made to replace; online every '
+                 f'player\'s copy drives it with the donor\'s handling. They race against rivals of the donor\'s class.'
+                 if slug in OWN_HANDLING and numbers == len(rows) else
+                 f'With the mod {OWN_HANDLING[slug]} on, they drive with handling of their own; without it, with the handling of '
                  f'their donor, the game\'s car they were made to replace. They race against rivals of the donor\'s class.'
                  if slug in OWN_HANDLING else
                  'Each one drives with the handling of its donor, the game\'s car it was made to replace, and races against '
