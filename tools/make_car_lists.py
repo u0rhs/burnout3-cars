@@ -23,7 +23,10 @@ PACKS = {'Blacklist Cars': ('blacklist', 'Blacklist', 'Braia'), 'Burnout 2 Cars'
          'Revenge and Dominator Cars': ('revenge-and-dominator', 'Revenge and Dominator', 'Braia'),
          'Traffic Cars': ('traffic', 'Traffic', 'Braia'),
          'Burnout 3 Beta Cars': ('burnout-3-beta', 'Burnout 3 Beta', 'oob (Fresh_Burnout3)'),
-         'Revenge Prototype Cars': ('revenge-prototypes', 'Revenge Prototypes', 'oob (Fresh_Burnout3)')}
+         'Revenge Prototype Cars': ('revenge-prototypes', 'Revenge Prototypes', 'oob (Fresh_Burnout3)'),
+         'Super Type 1 DX and GT Cars': ('super-type-1-dx-gt', 'Super Type 1 DX and GT', 'Azzie')}
+# a pack whose cars drive with handling of their own through a mod: its list says so
+OWN_HANDLING = {'super-type-1-dx-gt': 'Super Type 1 DX and GT: driving (super-type-1-dxgt.b3mod)'}
 # a pack whose cars are early versions of finished ones: its list says what differs from the finished car
 DIFF_PACKS = {'burnout-3-beta', 'revenge-prototypes'}
 
@@ -71,8 +74,12 @@ def main(src, dst, diff_csv=None):
         for r in rows:
             c = r.split(' | ')[2]
             classes[c] = classes.get(c, 0) + 1
-        body = (f'# {title}: {len(rows)} cars\n\nAll cars by {maker}. Each one drives with the handling of its donor, the game\'s car it was '
-                f'made to replace, and races against rivals of its donor\'s class. Generated from the cars\' `car.ini` files by '
+        drive = (f'With the mod {OWN_HANDLING[slug]} on, they drive with handling of their own; without it, with the handling of '
+                 f'their donor, the game\'s car they were made to replace. They race against rivals of the donor\'s class.'
+                 if slug in OWN_HANDLING else
+                 'Each one drives with the handling of its donor, the game\'s car it was made to replace, and races against '
+                 'rivals of its donor\'s class.')
+        body = (f'# {title}: {len(rows)} cars\n\nAll cars by {maker}. {drive} Generated from the cars\' `car.ini` files by '
                 f'`tools/make_car_lists.py`.\n\n'
                 f'By class: ' + ', '.join(f'{c} {n}' for c, n in sorted(classes.items(), key=lambda x: -x[1])) + '.\n\n' +
                 ('| # | Name | Class | Donor | Own engine sound | Different from the finished car | Folder |\n|---|---|---|---|---|---|---|\n'

@@ -1,12 +1,12 @@
 # Burnout 3 cars
 
-Extra cars for [Burnout 3 Native](https://github.com/u0rhs/burnout3-native), the PC port of Burnout 3: Takedown: cars
-from the other Burnout games, the beta and prototype cars of Burnout 3 and Revenge, and the traffic, to drive beside
-the game's own.
+Extra cars for [Burnout 3 Native](https://github.com/u0rhs/burnout3-native), the PC port of Burnout 3: Takedown: 325
+cars in eight packs, from the other Burnout games, the beta and prototype cars of Burnout 3 and Revenge, the traffic,
+and Azzie's Super Type 1 DX and GT, to drive beside the game's own.
 
 **Thank you to the cars' makers:** Braia, who made the Blacklist, Burnout 2, Burnout Legends, Revenge and Dominator and
-Traffic cars and their mods; and oob (Fresh_Burnout3), who made the Revenge Prototypes and Burnout 3 Beta cars. Each
-pack names its maker.
+Traffic cars and their mods; oob (Fresh_Burnout3), who made the Revenge Prototypes and Burnout 3 Beta cars; and Azzie,
+who made the Super Type 1 DX and GT and their driving mod. Each pack names its maker.
 
 This is a fan project for Burnout 3 Native, a fan-made PC port of Burnout 3: Takedown, not made or approved by EA or
 Criterion. The cars' models come from the Burnout games; their makers made them into cars for this port. No licence is
@@ -24,10 +24,12 @@ claimed for them. Questions, or a car of yours in here that shouldn't be? Open a
 **Several packs at once:** unzip them all into one folder and pick that folder in step 2. The import finds every car
 in it, up to four folders deep, and says how many it brought in.
 
-**A mod** (below the packs): launcher > **Mods > Add mod...**, pick the `.b3mod` file, and turn it on in the list.
+**A mod** (below the packs): launcher > **Mods > Add mod...**, pick the `.b3mod` file, and turn it on in the
+list. The **Super Type 1 DX and GT** need theirs for their own handling: add `super-type-1-dxgt.b3mod` the same way,
+turn it on and allow it.
 
 Importing turns on SETTINGS > EXTRAS > **CUSTOM CARS**; the launcher's **Showroom** shows the cars too. **Coming:**
-in a later version of Burnout 3 Native (after 1.6.2), the launcher's **Get Mods** page will install these packs and mods with one
+in the next version of Burnout 3 Native, the launcher's **Get Mods** page will install these packs and mods with one
 click.
 
 ## The packs
@@ -80,7 +82,14 @@ car.
 <a href="https://github.com/u0rhs/burnout3-cars/releases/latest/download/burnout3-cars-traffic.zip">Download</a> &middot; <a href="car-lists/traffic.md">The cars</a>
 </td>
 <td width="50%" valign="top">
-<b>The mods that go with them</b>, by Braia: HD liveries for the Blacklist cars, full textures for the others, and fixes and colours for some of the game's own cars.<br>
+<a href="car-lists/super-type-1-dx-gt.md"><img src="pictures/super-type-1-dx-gt.jpg" width="100%" alt="The Super Type 1 DX and GT, each in two of its paints"></a><br>
+<b>Super Type 1 DX and GT</b> &middot; 2 cars &middot; by Azzie<br>
+<a href="https://github.com/u0rhs/burnout3-cars/releases/latest/download/burnout3-cars-super-type-1-dx-gt.zip">Download</a> &middot; <a href="car-lists/super-type-1-dx-gt.md">The cars</a>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<b>The mods that go with them:</b> by Braia, HD liveries for the Blacklist cars, full textures for the others, and fixes and colours for some of the game's own cars; by Azzie, the Super Type 1 DX and GT's own driving.<br>
 <a href="#mods-that-go-with-the-cars">The mods</a>
 </td>
 </tr>
@@ -88,7 +97,8 @@ car.
 
 ### Mods that go with the cars
 
-By Braia, also on the releases page. They're mods for the launcher's **Mods** page, not cars.
+Also on the releases page. They're mods for the launcher's **Mods** page, not cars. The first three are by Braia, the
+last one by Azzie.
 
 - **Blacklist cars: HD liveries** ([b3-blacklist-textures.b3mod](https://github.com/u0rhs/burnout3-cars/releases/latest/download/b3-blacklist-textures.b3mod)):
   the 16 Blacklist cars' liveries in full detail (2048 x 1024). The cars work without it, with smaller textures.
@@ -100,6 +110,11 @@ By Braia, also on the releases page. They're mods for the launcher's **Mods** pa
   and new colours: three for the Custom Coupe Ultimate, one for the Classic Hotrod, and the Blacklist livery as the
   Assassin Coupe's colour 4. Change colours on SELECT CAR with
   Square (PlayStation pad), X (Xbox pad) or V (keyboard). It needs the North American disc (SLUS-21050).
+- **Super Type 1 DX and GT: driving** ([super-type-1-dxgt.b3mod](https://github.com/u0rhs/burnout3-cars/releases/latest/download/super-type-1-dxgt.b3mod)):
+  a script that gives the Super Type 1 DX and GT handling of their own, and SELECT CAR's bars show it. The launcher
+  asks you to allow it when you turn it on (it writes the game's memory to set the numbers). Races with it keep their
+  own records; online, everyone in a game needs it too, as with every gameplay mod. Without it the two cars drive like
+  the Super Type 1.
 
 ## What you need
 
@@ -111,7 +126,8 @@ By Braia, also on the releases page. They're mods for the launcher's **Mods** pa
 
 Each car keeps its own look but drives with the handling of its **donor**: the game's car it was made to replace. Its
 rivals are cars of the donor's class (Compact, Muscle, Coupe, Sports, Super, Special or Heavyweight), and the car lists
-say which donor each one has, and which cars bring their own engine sound; the others sound like their donor.
+say which donor each one has, and which cars bring their own engine sound; the others sound like their donor. The
+Super Type 1 DX and GT drive with handling of their own while their mod is on.
 
 A race with a custom car counts towards your profile (totals and unlocks), but its records, ghosts and best times are
 kept apart from the game's. Nothing of the car goes into your save.
