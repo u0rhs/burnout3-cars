@@ -98,7 +98,8 @@ car.
 ### Mods that go with the cars
 
 Also on the releases page. They're mods for the launcher's **Mods** page, not cars. The first three are by Braia, the
-last one by Azzie.
+last one by Azzie. Braia's three are on the launcher's **Get Mods** page too (Burnout 3 Native 1.6.1 and newer): press
+**Install** there, then turn the mod on on the **Mods** page.
 
 - **Blacklist cars: HD liveries** ([b3-blacklist-textures.b3mod](https://github.com/u0rhs/burnout3-cars/releases/latest/download/b3-blacklist-textures.b3mod)):
   the 16 Blacklist cars' liveries in full detail (2048 x 1024). The cars work without it, with smaller textures.
