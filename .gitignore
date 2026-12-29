@@ -9,3 +9,5 @@
 *.b3mod
 *.png
 textures/
+# (except the launcher's card pictures of the packs: made from the README's pictures, no game file)
+!pictures/launcher/*.png
