@@ -55,8 +55,22 @@ def read_diff(path):
     return out
 
 
+def read_build(path):
+    """look.csv's `build` column, if it has one: the build a car comes from (June 8 build, Crash and Burn, Japanese beta)"""
+    import csv
+    out = {}
+    if not path:
+        return out
+    with open(path, encoding='utf-8', newline='') as f:
+        for r in csv.DictReader(f):
+            if (r.get('build') or '').strip():
+                out[r['folder'].strip()] = r['build'].strip()
+    return out
+
+
 def main(src, dst, diff_csv=None):
     diff = read_diff(diff_csv)
+    build = read_build(diff_csv)
     totals = []
     for pack in sorted(p for p in src.iterdir() if p.is_dir()):
         key = re.sub(r'^\d+\s+', '', pack.name)
@@ -71,6 +85,9 @@ def main(src, dst, diff_csv=None):
             cls, _, num = ini['donor'].partition('/')
             own = 'yes' if 'hwd' in ini and 'lwd' in ini else ''
             extra = f" {diff.get(car.name, '')} |" if slug in DIFF_PACKS else ''
+            frm = slug in DIFF_PACKS and any(k in build for k in [c.name for c in pack.iterdir()])
+            if frm:
+                extra = f" {build.get(car.name, '')} |" + extra
             rows.append(f"| {len(rows) + 1} | {ini['name']} | {CLASSES.get(cls.upper(), cls)} | {cls.upper()}/{num.upper()} | {own} |{extra} `{car.name}` |")
         classes = {}
         for r in rows:
@@ -88,7 +105,9 @@ def main(src, dst, diff_csv=None):
         body = (f'# {title}: {len(rows)} cars\n\nAll cars by {maker}. {drive} Generated from the cars\' `car.ini` files by '
                 f'`tools/make_car_lists.py`.\n\n'
                 f'By class: ' + ', '.join(f'{c} {n}' for c, n in sorted(classes.items(), key=lambda x: -x[1])) + '.\n\n' +
-                ('| # | Name | Class | Donor | Own engine sound | Different from the finished car | Folder |\n|---|---|---|---|---|---|---|\n'
+                ('| # | Name | Class | Donor | Own engine sound | From | Different from the finished car | Folder |\n|---|---|---|---|---|---|---|---|\n'
+                 if slug in DIFF_PACKS and any(k in build for k in [c.name for c in pack.iterdir()]) else
+                 '| # | Name | Class | Donor | Own engine sound | Different from the finished car | Folder |\n|---|---|---|---|---|---|---|\n'
                  if slug in DIFF_PACKS else '| # | Name | Class | Donor | Own engine sound | Folder |\n|---|---|---|---|---|---|\n') + '\n'.join(rows) + '\n')
         (dst / f'{slug}.md').write_text(body, encoding='utf-8')
         totals.append((title, len(rows)))

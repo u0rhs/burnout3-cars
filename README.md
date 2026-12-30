@@ -1,6 +1,6 @@
 # Burnout 3 cars
 
-Extra cars for [Burnout 3 Native](https://github.com/u0rhs/burnout3-native), the PC port of Burnout 3: Takedown: 325
+Extra cars for [Burnout 3 Native](https://github.com/u0rhs/burnout3-native), the PC port of Burnout 3: Takedown: 331
 cars in eight packs, from the other Burnout games, the beta and prototype cars of Burnout 3 and Revenge, the traffic,
 and Azzie's Super Type 1 DX and GT, to drive beside the game's own.
 
@@ -73,7 +73,7 @@ car.
 </td>
 <td width="50%" valign="top">
 <a href="car-lists/burnout-3-beta.md"><img src="pictures/burnout-3-beta.jpg" width="100%" alt="Six of the Burnout 3 Beta cars"></a><br>
-<b>Burnout 3 Beta</b> &middot; 52 cars &middot; by oob<br>
+<b>Burnout 3 Beta</b> &middot; 58 cars &middot; by oob<br>
 <a href="https://github.com/u0rhs/burnout3-cars/releases/latest/download/burnout3-cars-burnout-3-beta.zip">Download</a> &middot; <a href="car-lists/burnout-3-beta.md">The cars</a>
 </td>
 </tr>

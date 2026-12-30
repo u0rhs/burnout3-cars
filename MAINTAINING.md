@@ -13,7 +13,7 @@ check `git status` before a commit anyway.
 | `burnout3-cars-burnout-legends.zip` | `Burnout Legends Cars/` (30) |
 | `burnout3-cars-revenge-and-dominator.zip` | `Revenge and Dominator Cars/` (115) |
 | `burnout3-cars-revenge-prototypes.zip` | `Revenge Prototype Cars/` (36), oob's |
-| `burnout3-cars-burnout-3-beta.zip` | `Burnout 3 Beta Cars/` (52), oob's |
+| `burnout3-cars-burnout-3-beta.zip` | `Burnout 3 Beta Cars/` (58), oob's |
 | `burnout3-cars-traffic.zip` | `Traffic Cars/` (50) |
 | `burnout3-cars-super-type-1-dx-gt.zip` | `Super Type 1 DX and GT Cars/` (2), Azzie's |
 | `b3-blacklist-textures.b3mod` | the mod folder `b3-blacklist-textures` zipped (mod.ini at its top) |
