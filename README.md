@@ -5,8 +5,9 @@ cars in eight packs, from the other Burnout games, the beta and prototype cars o
 and Azzie's Super Type 1 DX and GT, to drive beside the game's own.
 
 **Thank you to the cars' makers:** Braia, who made the Blacklist, Burnout 2, Burnout Legends, Revenge and Dominator and
-Traffic cars and their mods; oob (Fresh_Burnout3), who made the Revenge Prototypes and Burnout 3 Beta cars; and Azzie,
-who made the Super Type 1 DX and GT and their driving mod. Each pack names its maker.
+Traffic cars and their mods; oob (Fresh_Burnout3), who made the Revenge Prototypes and Burnout 3 Beta
+cars and ported the finished Revenge cars too; and Azzie, who made the Super Type 1 DX and GT and their driving mod.
+Each pack names its maker.
 
 This is a fan project for Burnout 3 Native, a fan-made PC port of Burnout 3: Takedown, not made or approved by EA or
 Criterion. The cars' models come from the Burnout games; their makers made them into cars for this port. No licence is
@@ -60,7 +61,7 @@ car.
 </td>
 <td width="50%" valign="top">
 <a href="car-lists/revenge-and-dominator.md"><img src="pictures/revenge-and-dominator.jpg" width="100%" alt="Six of the Revenge and Dominator cars"></a><br>
-<b>Revenge and Dominator</b> &middot; 115 cars &middot; by Braia<br>
+<b>Revenge and Dominator</b> &middot; 115 cars &middot; by Braia; the Revenge cars also ported by oob (Fresh_Burnout3)<br>
 <a href="https://github.com/u0rhs/burnout3-cars/releases/latest/download/burnout3-cars-revenge-and-dominator.zip">Download</a> &middot; <a href="car-lists/revenge-and-dominator.md">The cars</a>
 </td>
 </tr>

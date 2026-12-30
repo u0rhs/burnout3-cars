@@ -20,7 +20,7 @@ CLASSES = {'COMP': 'Compact', 'MSCL': 'Muscle', 'CUPE': 'Coupe', 'SPRT': 'Sports
 # the pack folders' names (without their number) -> (file, title, maker)
 PACKS = {'Blacklist Cars': ('blacklist', 'Blacklist', 'Braia'), 'Burnout 2 Cars': ('burnout-2', 'Burnout 2', 'Braia'),
          'Burnout Legends Cars': ('burnout-legends', 'Burnout Legends', 'Braia'),
-         'Revenge and Dominator Cars': ('revenge-and-dominator', 'Revenge and Dominator', 'Braia'),
+         'Revenge and Dominator Cars': ('revenge-and-dominator', 'Revenge and Dominator', 'Braia; the Revenge cars were also ported by oob (Fresh_Burnout3)'),
          'Traffic Cars': ('traffic', 'Traffic', 'Braia'),
          'Burnout 3 Beta Cars': ('burnout-3-beta', 'Burnout 3 Beta', 'oob (Fresh_Burnout3)'),
          'Revenge Prototype Cars': ('revenge-prototypes', 'Revenge Prototypes', 'oob (Fresh_Burnout3)'),

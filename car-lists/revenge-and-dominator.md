@@ -1,6 +1,6 @@
 # Revenge and Dominator: 115 cars
 
-All cars by Braia. Each one drives with the handling of its donor, the game's car it was made to replace, and races against rivals of its donor's class. Generated from the cars' `car.ini` files by `tools/make_car_lists.py`.
+All cars by Braia; the Revenge cars were also ported by oob (Fresh_Burnout3). Each one drives with the handling of its donor, the game's car it was made to replace, and races against rivals of its donor's class. Generated from the cars' `car.ini` files by `tools/make_car_lists.py`.
 
 By class: Sports 33, Coupe 29, Muscle 21, Super 18, Special 10, Heavyweight 4.
 
